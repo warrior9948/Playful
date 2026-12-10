@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f9dce9">
+  <title>A Little Question For You 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+    <div class="moon"></div>
+    <div id="ambient-particles"></div>
+  </div>
+
+  <button class="sound-toggle" id="soundToggle" type="button" aria-label="Toggle sound">♪ Sound: Off</button>
+  <main>
+    <section class="screen active" id="welcomeScreen">
+      <div class="glass welcome-card">
+        <p class="eyebrow">A tiny moment, just for you</p>
+        <h1 class="script-title">I have a little<br>question for you...</h1>
+        <div class="envelope-wrap" aria-hidden="true">
+          <div class="envelope" id="introEnvelope">
+            <div class="envelope-back"></div>
+            <div class="letter-peek"><span>♡</span></div>
+            <div class="envelope-flap"></div>
+            <div class="envelope-front"></div>
+            <div class="seal">♡</div>
+          </div>
+        </div>
+        <p class="soft-copy">A little note, wrapped with a lot of care.</p>
+        <button class="primary-btn" id="openQuestion">Open My Question <span>💌</span></button>
+      </div>
+    </section>
+
+    <section class="screen" id="questionScreen">
+      <div class="glass question-card">
+        <div class="tiny-sparkle">✧　♡　✧</div>
+        <p class="eyebrow">Okay... here goes nothing</p>
+        <h2 id="questionText">Will you be my girlfriend? 🥺💗</h2>
+        <p class="soft-copy" id="questionSubtext">Whatever your answer, thank you for hearing me out.</p>
+        <div class="choice-area">
+          <button class="yes-btn" id="yesButton" type="button">YES! 💗</button>
+          <button class="no-btn" id="noButton" type="button">No 🙈</button>
+        </div>
+        <p class="reaction" id="reaction" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="screen" id="celebrationScreen">
+      <div class="celebration-content">
+        <div class="big-heart" aria-hidden="true">💗</div>
+        <p class="eyebrow">A new little chapter</p>
+        <h2 class="celebration-title">YOU JUST MADE<br>MY DAY!!! 💗</h2>
+        <p class="celebration-copy">Thank you for saying yes! 🥹</p>
+        <p class="soft-copy">Here's to kindness, laughter, and lovely little memories.</p>
+        <button class="primary-btn" id="readLetter">Read Your Little Letter 💌</button>
+      </div>
+      <div id="celebration-particles" aria-hidden="true"></div>
+    </section>
+
+    <section class="screen" id="letterScreen">
+      <div class="letter-scene">
+        <div class="letter-envelope" aria-hidden="true"><div class="letter-envelope-flap"></div><div class="letter-envelope-heart">♡</div></div>
+        <article class="letter-paper glass">
+          <p class="eyebrow">A note from the heart</p>
+          <h2 class="script-title">For you, with care</h2>
+          <p id="typedLetter" class="typed-letter"></p>
+          <p class="signature" id="signature">— From me, with a smile ♡</p>
+        </article>
+      </div>
+      <button class="primary-btn surprise-trigger" id="showSurprises">There are little surprises too ✨</button>
+    </section>
+
+    <section class="screen" id="surprisesScreen">
+      <div class="surprise-heading">
+        <p class="eyebrow">A tiny collection of happy things</p>
+        <h2 class="script-title">Little pockets of joy ✨</h2>
+        <p class="soft-copy">Tap each one and see what appears.</p>
+      </div>
+      <div class="surprise-grid">
+        <button class="surprise-card" id="jarCard" type="button"><span class="surprise-icon">🫙</span><strong>Memory Jar</strong><small>Open a little note</small></button>
+        <button class="surprise-card" id="reasonsCard" type="button"><span class="surprise-icon">🌸</span><strong>Reasons to Smile</strong><small>Flip a happy thought</small></button>
+        <button class="surprise-card" id="hugCard" type="button"><span class="surprise-icon">🤗</span><strong>A Little Hug</strong><small>Tap for a heart shower</small></button>
+        <button class="surprise-card" id="universeCard" type="button"><span class="surprise-icon">🌙</span><strong>Our Little Universe</strong><small>Visit the night sky</small></button>
+        <button class="surprise-card" id="giftCard" type="button"><span class="surprise-icon">🎁</span><strong>One More Surprise</strong><small>Open your gift</small></button>
+      </div>
+      <p class="surprise-result glass" id="surpriseResult" aria-live="polite">Choose a little surprise above ♡</p>
+      <div class="flip-area" id="flipArea" hidden></div>
+    </section>
+  </main>
+
+  <div class="modal" id="universeModal" aria-hidden="true">
+    <div class="universe-panel">
+      <button class="modal-close" id="closeUniverse" type="button" aria-label="Close">×</button>
+      <div class="universe-stars" id="universeStars"></div>
+      <div class="universe-moon">☾</div>
+      <p class="eyebrow">A little reminder</p>
+      <h2>Even the smallest stars<br>make the sky brighter.</h2>
+      <p>Keep finding reasons to look up. ✨</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
